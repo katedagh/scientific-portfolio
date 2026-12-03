@@ -195,6 +195,10 @@ header.scrolled {
 
 
 
+#about {
+       clip-path: polygon(0% 10%, 100% 0%, 100% 100%, 0% 100%);
+     min-height: 700px;
+}
 
 
 
@@ -207,7 +211,7 @@ header.scrolled {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     width: 100%;
-    margin-top: 30px;
+    margin-top: 70px;
     margin-bottom: 170px;
 }
 .card {
@@ -238,7 +242,7 @@ header.scrolled {
     grid-template-columns: 3fr 2fr;
     justify-content: space-between;
     gap: 50px;
-    margin-bottom: 100px;
+    margin-bottom: 150px;
     margin-top: 70px;
 }
 
@@ -251,11 +255,63 @@ header.scrolled {
     background-position: center;
 }
 
+
+
 .box-text h3 {
     margin-bottom: 8px;
     margin-top: 20px;
 }
 
+.scroll-anim{
+    opacity: 0;
+}
+@keyframes slideRight {
+	0% {
+		opacity: 0;
+		transform: translateX(250px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+.slide-right.animate {
+    animation: slideRight 1s ease 0s 1 normal forwards;
+}
+
+ @keyframes slideLeft {
+	0% {
+		opacity: 0;
+		transform: translateX(-250px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+.slide-left.animate {
+    animation: slideLeft 1s ease 0s 1 normal forwards;
+
+}
+
+ @keyframes slideUp {
+	0% {
+		opacity: 0;
+		transform: translateY(250px);
+	}
+
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.slide-up.animate {
+    animation: slideUp 1s ease 0s 1 normal forwards;
+
+}
 .box-text p {
     margin-bottom: 8px;
 }
