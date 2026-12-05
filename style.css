@@ -136,7 +136,8 @@ header.scrolled {
     margin-top: 10px;
 }
 .hero h1{
-    font-size: 2.5rem;
+    font-size: 2.9rem;
+    font-family: "Newsreader";
 }
 .yellow-text {
     color: var(--secondary-yellow);
@@ -144,17 +145,21 @@ header.scrolled {
 
 .text-thin {
     font-weight: 300;
+    font-size: 1.1rem;
 }
 .text-small {
-    font-size: 0.9rem;
+    font-size: 1rem;
 }
 .text-bigger {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
 }
 .text-uppcs {
     text-transform: uppercase;
 }
 
+p {
+    line-height: 1.4rem;
+}
 
 
 
@@ -169,6 +174,7 @@ header.scrolled {
 .sections {
     min-height: 500px;
     background-color: var(--background-gray);
+    background-image: url(img/polygon-scatter-haikei.svg);
     color: #000;
 }
 
@@ -257,6 +263,8 @@ header.scrolled {
 
 
 
+
+
 .box-text h3 {
     margin-bottom: 8px;
     margin-top: 20px;
@@ -331,6 +339,41 @@ header.scrolled {
     align-items: center;
     justify-content: center;
     margin-top: 50px;
+}
+
+@keyframes shake {
+	0%,
+	100% {
+		transform: rotate(0deg);
+		transform-origin: 50% 50%;
+	}
+
+	10% {
+		transform: rotate(8deg);
+	}
+
+	20%,
+	40%,
+	60% {
+		transform: rotate(-10deg);
+	}
+
+	30%,
+	50%,
+	70% {
+		transform: rotate(10deg);
+	}
+
+	80% {
+		transform: rotate(-8deg);
+	}
+
+	90% {
+		transform: rotate(8deg);
+	}
+}
+.contact:hover .heading svg {
+animation: shake 2s ease-out 0s 1 normal none;
 }
 .contact-form {
     display: flex;
@@ -407,5 +450,20 @@ footer a {
 }
     .hero img {
         max-height: 200px;
+    }
+
+        .scroll-anim {
+        opacity: 1;
+        transform: none;
+        animation: none !important;
+    }
+
+    .box {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .box-img {
+        display: none;
     }
 }
